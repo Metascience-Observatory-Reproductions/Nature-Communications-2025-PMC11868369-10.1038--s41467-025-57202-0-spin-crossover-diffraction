@@ -1,0 +1,99 @@
+'Fig. 2d'              col A   run0 n=   63 [time] best |rho|=0.6310 randn/tail8-40 offset=603
+'Fig. 2d'              col B   run0 n=   63 [( 2 0 0 )/intensity] best |rho|=0.6181 randn/head8-40 offset=603
+'Fig. 2d'              col C   run0 n=   60 [time] best |rho|=0.6296 randn/tail8-40 offset=603
+'Fig. 2d'              col D   run0 n=   60 [( 6 0 0 )/intensity] best |rho|=0.5651 rand/tail8-40 offset=1952
+'Fig. 2d'              col E   run0 n=   68 [time] best |rho|=0.6339 randn/tail8-40 offset=603
+'Fig. 2d'              col F   run0 n=   68 [( 0 2 0 )/intensity] best |rho|=0.6320 randn/tail8-40 offset=6235
+'Fig. 2d'              col G   run0 n=   63 [time] best |rho|=0.6310 randn/tail8-40 offset=603
+'Fig. 2d'              col H   run0 n=   63 [( 6 1 0 )/intensity] best |rho|=0.6374 randn/tail8-40 offset=1746
+'Fig. 2d'              col I   run0 n=   63 [time] best |rho|=0.6310 randn/tail8-40 offset=603
+'Fig. 2d'              col J   run0 n=   63 [( 4 3 0 )/intensity] best |rho|=0.5711 randn/head8-40 offset=603
+'Fig. 3b and 3c'       col A   run0 n=   72 [peak shift/time] best |rho|=0.6259 randn/tail8-40 offset=603
+'Fig. 3b and 3c'       col B   run0 n=   72 [( 2 0 0 )/Y1] best |rho|=0.5941 randn/tail8-40 offset=1499
+'Fig. 3b and 3c'       col C   run0 n=   72 [( 0 2 0 )/Y2] best |rho|=0.6528 randn/head8-40 offset=2498
+'Fig. 3b and 3c'       col D   run0 n=   72 [( 3 2 1 )/Y3] best |rho|=0.6498 randn/tail8-40 offset=1499
+'Fig. 3b and 3c'       col E   run0 n=   72 [( 1 3 1 )/Y4] best |rho|=0.6876 randn/tail8-40 offset=1499
+'Fig. 3b and 3c'       col F   run0 n=   72 [( 0 4 2 )/Y5] best |rho|=0.6399 randn/tail8-40 offset=4239
+'Fig. 3b and 3c'       col H   run0 n=   72 [( 2 0 0 )/Y1] best |rho|=0.6821 rand/tail8-40 offset=2750
+'Fig. 3b and 3c'       col I   run0 n=   72 [( 0 2 0 )/Y2] best |rho|=0.6032 randn/head8-40 offset=2574
+'Fig. 3b and 3c'       col J   run0 n=   72 [( 3 2 1 )/Y3] best |rho|=0.6215 rand/tail8-40 offset=6358
+'Fig. 3b and 3c'       col K   run0 n=   72 [( 1 3 1 )/Y4] best |rho|=0.5905 rand/tail8-40 offset=1481
+'Fig. 3b and 3c'       col L   run0 n=   72 [( 0 4 2 )/Y5] best |rho|=0.5668 randn/head8-40 offset=6210
+'Fig. 4b'              col A   run0 n=   39 [time delay (ps)/-1.1] best |rho|=0.5826 randn/skip1 offset=607
+'Fig. 4b'              col B   run0 n=   39 [torsion/-0.12041771427896] best |rho|=0.6333 randn/skip1 offset=607
+'Fig. 4b'              col C   run0 n=   39 [elongation/-0.00272703999999] best |rho|=0.5876 rand/all offset=4317
+'Fig. 4b'              col D   run0 n=   39 [sd torsion/0.187038726490263] best |rho|=1.0000 randn/skip1 offset=3323  <== MATCH
+'Fig. 4b'              col E   run0 n=   39 [sd elongation/0.017676386745] best |rho|=1.0000 randn/all offset=3183  <== MATCH
+'Fig. 5a and 5b'       col A   run0 n=   31 [peak shift/time] best |rho|=0.6642 randn/skip1 offset=615
+'Fig. 5a and 5b'       col B   run0 n=   31 [( 2 0 0 )/Y1] best |rho|=0.6452 randn/all offset=1746
+'Fig. 5a and 5b'       col C   run0 n=   31 [( 0 2 0 )/Y2] best |rho|=0.6449 rand/skip1 offset=4255
+'Fig. 5a and 5b'       col D   run0 n=   31 [( 3 2 1 )/Y3] best |rho|=0.6334 randn/all offset=616
+'Fig. 5a and 5b'       col E   run0 n=   31 [( 1 3 1 )/Y4] best |rho|=0.6404 randn/all offset=2579
+'Fig. 5a and 5b'       col F   run0 n=   31 [( 0 4 2 )/Y5] best |rho|=0.6391 randn/all offset=2579
+'Fig. 5a and 5b'       col H   run0 n=   31 [( 2 0 0 )/Y1] best |rho|=0.6448 randn/skip1 offset=6236
+'Fig. 5a and 5b'       col I   run0 n=   31 [( 0 2 0 )/Y2] best |rho|=0.6749 randn/skip1 offset=6236
+'Fig. 5a and 5b'       col J   run0 n=   31 [( 3 2 1 )/Y3] best |rho|=0.7239 randn/skip1 offset=1866
+'Fig. 5a and 5b'       col K   run0 n=   31 [( 1 3 1 )/Y4] best |rho|=0.6902 randn/all offset=4274
+'Fig. 5a and 5b'       col L   run0 n=   31 [( 0 4 2 )/Y5] best |rho|=0.6635 randn/skip1 offset=1751
+'Fig. 6'               col A   run0 n= 1899 [q] best |rho|=0.5588 randn/tail8-40 offset=6210
+'Fig. 6'               col B   run0 n= 1899 [a)/intensity] best |rho|=0.6058 randn/tail8-40 offset=2449
+'Fig. 6'               col C   run0 n= 1899 [b) +2ps/on-off] best |rho|=0.6138 rand/head8-40 offset=6245
+'Fig. 6'               col D   run0 n= 1899 [c) +85ps/on-off] best |rho|=0.5949 randn/head8-40 offset=2589
+'Fig. 6'               col E   run0 n= 1899 [d) +175ps/on-off] best |rho|=0.5816 rand/tail8-40 offset=591
+'Fig. 6'               col G   run0 n= 1900 [q] best |rho|=0.5587 randn/tail8-40 offset=6210
+'Fig. 6'               col H   run0 n= 1900 [e) +37ns/on-off] best |rho|=0.6180 randn/tail8-40 offset=6250
+'Fig. 6'               col J   run0 n=  999 [q] best |rho|=0.5587 randn/head8-40 offset=6210
+'Fig. 6'               col K   run0 n=  999 [f) thermal/on-off] best |rho|=0.6169 randn/tail8-40 offset=4427
+'Supple. Fig.1'        col A   run0 n=   23 [1/d2/0.0225004500067501] best |rho|=0.7303 randn/skip1 offset=905
+'Supple. Fig.1'        col B   run0 n=   23 [ln (I / I0)/0.00257899903031] best |rho|=0.7543 rand/skip1 offset=1580
+'Supple. Fig.5 '       col A   run0 n=  201 [Figure a/Fe-N bond elongatio] best |rho|=0.5587 randn/tail8-40 offset=6210
+'Supple. Fig.5 '       col B   run0 n=  201 [Pearson Correlation Coeffici] best |rho|=0.6287 rand/head8-40 offset=6351
+'Supple. Fig.5 '       col C   run0 n=  201 [Pearson Correlation Coeffici] best |rho|=0.6073 randn/tail8-40 offset=603
+'Supple. Fig.5 '       col D   run0 n=  201 [Figure b/rotation] best |rho|=0.5838 rand/tail8-40 offset=95
+'Supple. Fig.5 '       col E   run0 n=  201 [Pearson Correlation Coeffici] best |rho|=0.6012 randn/head8-40 offset=605
+'Supple. Fig.5 '       col F   run0 n=  201 [Pearson Correlation Coeffici] best |rho|=0.5724 rand/head8-40 offset=6358
+'Supple. Fig. 9'       col A   run0 n=   22 [Time delay (ps)/37000] best |rho|=0.7894 randn/skip1 offset=5309
+'Supple. Fig. 9'       col B   run0 n=   22 [FWHM (A-1)/0.0011] best |rho|=0.7518 randn/skip1 offset=2431
+'Supple. Fig. 11'      col A   run0 n=   64 [raw data/200] best |rho|=0.6094 rand/tail8-40 offset=4464
+'Supple. Fig. 11'      col B   run0 n=   61 [600] best |rho|=0.5699 randn/head8-40 offset=5796
+'Supple. Fig. 11'      col C   run0 n=   68 [020] best |rho|=0.6319 randn/tail8-40 offset=6235
+'Supple. Fig. 11'      col D   run0 n=   64 [610] best |rho|=0.6370 randn/tail8-40 offset=1746
+'Supple. Fig. 11'      col E   run0 n=   64 [430] best |rho|=0.5691 randn/head8-40 offset=5796
+'Supple. Fig. 11'      col G   run0 n=   52 [fit oscillations/fit200] best |rho|=0.6079 randn/head8-40 offset=606
+'Supple. Fig. 11'      col H   run0 n=   43 [fit600] best |rho|=0.5630 rand/head8-40 offset=1809
+'Supple. Fig. 11'      col I   run0 n=   51 [fit020] best |rho|=0.6594 rand/tail8-40 offset=6353
+'Supple. Fig. 11'      col J   run0 n=   53 [fit610] best |rho|=0.5846 randn/head8-40 offset=606
+'Supple. Fig. 11'      col K   run0 n=   49 [fit430] best |rho|=0.5567 randn/head8-40 offset=4201
+'Supple. Fig. 12'      col A   run0 n=   25 [FFT/x200] best |rho|=0.7446 randn/all offset=2578
+'Supple. Fig. 12'      col B   run0 n=   25 [fft200] best |rho|=0.7375 rand/all offset=6838
+'Supple. Fig. 12'      col C   run0 n=   25 [x020] best |rho|=0.7448 randn/all offset=2578
+'Supple. Fig. 12'      col D   run0 n=   25 [fft020] best |rho|=0.7194 randn/skip1 offset=6174
+'Supple. Fig. 12'      col E   run0 n=   21 [x600 ] best |rho|=0.8420 randn/skip1 offset=6238
+'Supple. Fig. 12'      col F   run0 n=   21 [fft600] best |rho|=0.8169 randn/skip1 offset=4211
+'Supple. Fig. 12'      col G   run0 n=   26 [x610] best |rho|=0.7450 randn/skip1 offset=2578
+'Supple. Fig. 12'      col H   run0 n=   26 [fft610] best |rho|=0.7062 randn/skip1 offset=616
+'Supple. Fig. 12'      col I   run0 n=   24 [x430] best |rho|=0.7280 randn/all offset=2579
+'Supple. Fig. 12'      col J   run0 n=   24 [fft430] best |rho|=0.7849 rand/skip1 offset=3196
+'Supple. Fig. 12'      col L   run0 n=   51 [Difference data/i_200] best |rho|=0.5921 rand/head8-40 offset=2330
+'Supple. Fig. 12'      col M   run0 n=   51 [t200] best |rho|=0.5797 randn/all offset=592
+'Supple. Fig. 12'      col N   run0 n=   50 [i_020] best |rho|=0.6035 rand/head8-40 offset=5415
+'Supple. Fig. 12'      col O   run0 n=   50 [t020] best |rho|=0.5835 randn/skip1 offset=594
+'Supple. Fig. 12'      col P   run0 n=   42 [i_600] best |rho|=0.6128 rand/head8-40 offset=2482
+'Supple. Fig. 12'      col Q   run0 n=   42 [t600] best |rho|=0.5865 rand/all offset=1477
+'Supple. Fig. 12'      col R   run0 n=   52 [i_610] best |rho|=0.6647 rand/tail8-40 offset=6401
+'Supple. Fig. 12'      col S   run0 n=   52 [t610] best |rho|=0.5860 randn/skip1 offset=592
+'Supple. Fig. 12'      col T   run0 n=   49 [i_430] best |rho|=0.6472 randn/head8-40 offset=2418
+'Supple. Fig. 12'      col U   run0 n=   49 [t430] best |rho|=0.5790 randn/skip1 offset=595
+'Supple. Fig. 13'      col A   run0 n=   68 [time delay] best |rho|=0.5877 rand/head8-40 offset=1480
+'Supple. Fig. 13'      col B   run0 n=   68 [raw data/( 2 0 0 )] best |rho|=0.6278 rand/tail8-40 offset=2746
+'Supple. Fig. 13'      col C   run0 n=   68 [( 0 2 0 )] best |rho|=0.6257 randn/tail8-40 offset=2577
+'Supple. Fig. 13'      col D   run0 n=   68 [( 3 2 1 )] best |rho|=0.6169 randn/tail8-40 offset=6170
+'Supple. Fig. 13'      col E   run0 n=   68 [( 1 3 1 )] best |rho|=0.6416 rand/tail8-40 offset=1477
+'Supple. Fig. 13'      col F   run0 n=   68 [( 0 4 2 )] best |rho|=0.5912 rand/tail8-40 offset=1477
+'Supple. Fig. 13'      col H   run0 n=   68 [fit/( 2 0 0 )] best |rho|=0.6178 randn/head8-40 offset=603
+'Supple. Fig. 13'      col I   run0 n=   68 [( 0 2 0 )] best |rho|=0.6161 randn/head8-40 offset=2575
+'Supple. Fig. 13'      col J   run0 n=   68 [( 3 2 1 )] best |rho|=0.6173 rand/tail8-40 offset=1480
+'Supple. Fig. 13'      col K   run0 n=   68 [( 1 3 1 )] best |rho|=0.6066 rand/tail8-40 offset=1480
+'Supple. Fig. 13'      col L   run0 n=   68 [( 0 4 2 )] best |rho|=0.6077 rand/tail8-40 offset=1480
+
+column runs with |rho| > 0.999: 2
