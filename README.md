@@ -13,6 +13,10 @@ Doriana Vinci, Karl Ridier, Fengfeng Qi, Fernando Ardana-Lamas, Peter Zalden, La
 "Capturing ultrafast molecular motions and lattice dynamics in spin crossover film using femtosecond diffraction methods". *Nature Communications* 16, 2043 (2025).
 DOI: [10.1038/s41467-025-57202-0](https://doi.org/10.1038/s41467-025-57202-0) · Europe PMC: [PMC11868369](https://europepmc.org/article/PMC/PMC11868369)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in the paper's Source Data workbook (`41467_2025_57202_MOESM9_ESM.xlsx`, sheet `Fig. 4b`, 39 rows, one per time delay from −1.1 to 2.0001 ps), which is listed as "Source data" in the article. Its columns are `time delay (ps)`, `torsion`, `elongation`, `sd torsion` and `sd elongation`. `PMC11868369-fig4b-source-data.csv` is a transcription of the whole sheet (all 39 rows, full stored precision).
@@ -168,7 +172,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "Open Access funding enabled and organized by Projekt DEAL."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
